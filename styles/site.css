@@ -1,22 +1,70 @@
-/* Base: every element takes its size and colour from styles/variables.css.
-   Without this the browser's own sizes (13, 16, 18.72 px) show up on /style. Gaps come in chapter 3.4. */
+/* YOUR TURN start home-styles */
+/* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
+* { margin: 0; padding: 0; }
+
+img { max-width: 100%; height: auto; }
+
+a { color: inherit; }
+a:focus-visible {
+  outline: var(--focus-width) solid var(--accent);
+  outline-offset: var(--space-1);
+}
+
+/* The page: one column, as wide as a readable line, in the middle of the screen. */
 body {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-3) var(--space-6);
   font-family: var(--font-body);
   font-size: var(--size-0);
   line-height: var(--leading);
   color: var(--ink);
   background: var(--bg);
 }
-h1 { font-size: var(--size-3); color: var(--accent); }
-h2 { font-size: var(--size-2); }
-h3 { font-size: var(--size-1); }
-main p { max-width: var(--measure); }
-code { font-family: ui-monospace, monospace; font-size: 1em; }
-a { color: inherit; }
-footer { font-size: var(--size--1); color: var(--muted); }
 
-/* YOUR TURN start home-styles */
-/* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
+/* Sizes: every element takes one of the five. The accent is on the main heading only. */
+h1 { font-size: var(--size-3); line-height: 1.2; color: var(--accent); }
+h2 { font-size: var(--size-2); line-height: 1.2; }
+h3 { font-size: var(--size-1); line-height: 1.2; }
+.lead { font-size: var(--size-1); }
+main p { max-width: var(--measure); }
+code { font-family: ui-monospace, monospace; font-size: inherit; overflow-wrap: anywhere; }
+
+/* Header and footer: the same on every page. */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding-bottom: var(--space-5);
+}
+.site-name { font-weight: 700; }
+nav { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+footer {
+  margin-top: var(--space-6);
+  padding-top: var(--space-3);
+  border-top: var(--border-width) solid var(--muted);
+  font-size: var(--size--1);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+/* Gaps: small inside a group, large before the next group. */
+h1 + p { margin-top: var(--space-4); }
+p + p { margin-top: var(--space-3); }
+h2 { margin-top: var(--space-6); margin-bottom: var(--space-4); }
+h3 { margin-bottom: var(--space-2); }
+
+/* Project cards: the four lines of one project sit close, the next project sits far. */
+.projects { list-style: none; }
+.projects li + li { margin-top: var(--space-6); }
+
+/* The /style page: make each gap and colour visible. */
+.space-row, .swatch-row { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-2); }
+.space-bar { height: var(--space-3); background: var(--ink); }
+.swatch { width: var(--space-5); height: var(--space-5); border: var(--border-width) solid var(--muted); }
+.card { margin-top: var(--space-5); }
+.label { font-weight: 700; }
 /* YOUR TURN end home-styles */
 
 /* YOUR TURN start about-styles */
