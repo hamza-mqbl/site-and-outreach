@@ -28,4 +28,4 @@ Early versions of PersonAI planned from stale context: the AI kept acting on wha
 
 # The ask
 
-TODO
+Email me at hamzaaliics@gmail.com about a full-stack or AI engineering role, remote or in the UAE.
