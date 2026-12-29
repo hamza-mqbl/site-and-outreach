@@ -1,3 +1,20 @@
+/* Base: every element takes its size and colour from styles/variables.css.
+   Without this the browser's own sizes (13, 16, 18.72 px) show up on /style. Gaps come in chapter 3.4. */
+body {
+  font-family: var(--font-body);
+  font-size: var(--size-0);
+  line-height: var(--leading);
+  color: var(--ink);
+  background: var(--bg);
+}
+h1 { font-size: var(--size-3); color: var(--accent); }
+h2 { font-size: var(--size-2); }
+h3 { font-size: var(--size-1); }
+main p { max-width: var(--measure); }
+code { font-family: ui-monospace, monospace; font-size: 1em; }
+a { color: inherit; }
+footer { font-size: var(--size--1); color: var(--muted); }
+
 /* YOUR TURN start home-styles */
 /* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
 /* YOUR TURN end home-styles */
