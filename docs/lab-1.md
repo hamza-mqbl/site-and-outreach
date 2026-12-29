@@ -33,6 +33,12 @@ The first card: PersonAI.
 
 What I removed or rewrote: nothing failed, because every line on Home is copied from content/site.md, which already passed the checklist in chapter 2.4. I added no picture. I do not have a screenshot of the app that I have checked against my content doc, and an empty picture box would fail question 1.
 
+## About: what I cut (chapter 3.5)
+
+The moment in my story: early versions of PersonAI ignored what a user had just typed, and I found it by using the app myself.
+
+What I cut: the words "in a session" from the second sentence, and I split two long sentences so each one is 20 words or fewer. The facts did not change. I added no list of skills, because the two project cards on Home already show them with a result. I chose no photo.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had

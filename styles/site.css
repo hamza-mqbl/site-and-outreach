@@ -69,4 +69,20 @@ h3 { margin-bottom: var(--space-2); }
 
 /* YOUR TURN start about-styles */
 /* Chapter 3.5. Any new rules for the about page go here. */
+.about-text {
+  max-width: var(--measure);
+}
+
+h1 + .about-text {
+  margin-top: var(--space-4);
+}
+
+.about-text p + p {
+  margin-top: var(--space-3);
+}
+
+/* The ask is a new group, so it sits further from the story. */
+.about-text p + .ask {
+  margin-top: var(--space-5);
+}
 /* YOUR TURN end about-styles */
