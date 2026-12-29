@@ -17,6 +17,22 @@ The first heading in my content doc: "I am Hamza Maqbool, a full-stack and AI en
 2. Can I say who it is for and why I chose it? It is for a hiring manager who gives the page a few seconds. I chose PersonAI as the proof because it is live, and the user count can be checked.
 3. Does it come from my own content? Yes. It is the first sentence under Home in content/site.md, and the number is the one in the PersonAI result.
 
+## Three questions (home) (chapter 3.4)
+
+The hero: my first sentence as the heading, my second sentence as the lead, and my email address as a link.
+
+1. Does it carry information the visitor needs? Yes. It says who I am, one thing I built, the kind of role I want, that I am available now, and how to reach me.
+2. Can I say who it is for and why I chose it? It is for a hiring manager who reads only the top of the page. I chose an email link because the ask in my content doc is one action: email me.
+3. Does it come from my own content? Yes. Both sentences are the two Home sentences in content/site.md, and the address is the one in The ask.
+
+The first card: PersonAI.
+
+1. Does it carry information the visitor needs? Yes. It says what I built, why the duplicate checks exist, and the result: 2,500+ users and a 98% crash-free session rate.
+2. Can I say who it is for and why I chose it? It is for someone who wants proof before they email me. PersonAI comes first because it is live and they can open it.
+3. Does it come from my own content? Yes. The four lines are the What, Why, Result and Link of PersonAI in content/site.md.
+
+What I removed or rewrote: nothing failed, because every line on Home is copied from content/site.md, which already passed the checklist in chapter 2.4. I added no picture. I do not have a screenshot of the app that I have checked against my content doc, and an empty picture box would fail question 1.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had
