@@ -5,6 +5,8 @@
 img { max-width: 100%; height: auto; }
 
 a { color: inherit; }
+/* A link in the text is one line high. The padding makes it easier to tap and moves nothing. */
+main a { padding: var(--space-1) 0; }
 a:focus-visible {
   outline: var(--focus-width) solid var(--accent);
   outline-offset: var(--space-1);
@@ -35,7 +37,7 @@ header {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: var(--space-2) var(--space-4);
+  gap: var(--space-3) var(--space-4);
   padding-bottom: var(--space-5);
 }
 .site-name { font-weight: 700; }

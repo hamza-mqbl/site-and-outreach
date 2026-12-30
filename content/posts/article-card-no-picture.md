@@ -12,11 +12,11 @@ My home page has a social card, a picture with my name and one line. When I shar
 
 My article address is /blog/social-card-wrong-address. For this address WhatsApp drew a small card with the title, the first sentence and the host. The picture was missing.
 
-The article was about this same card. I had fixed the address of the card the same day. Now the card had the right address and no picture.
+The article was about this same card. I had fixed its address the same day. Now the card had the right address and no picture.
 
 ## What I tried
 
-First I thought the picture itself was broken. I opened /opengraph-image on the live site, and the picture loaded. So the image was fine.
+First I thought the picture itself was broken. I opened /opengraph-image on the live site, and it loaded. So the image was fine.
 
 Next I read the tags. A card is drawn from tags in the head of the page, so I searched both pages for og:image.
 
@@ -41,7 +41,7 @@ The fix was to read the pictures from the parent and pass them on.
 const images = parent ? ((await parent).openGraph?.images ?? []) : [];
 ```
 
-I added images to the openGraph block of the article. Then I built the site again and ran the same search.
+I added images to the openGraph block of the article, built the site again and ran the same search.
 
 ```
 $ curl -s http://localhost:3000/blog/social-card-wrong-address | grep -o '<meta property="og:image" content="[^"]*"'

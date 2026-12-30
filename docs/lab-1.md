@@ -51,6 +51,14 @@ If the image failed, a stranger would see a card with a grey box or no picture, 
 
 I cut the paragraph about the green tests from "The problem". It was true, but the last section already says a test that checks a tag exists does not check what is inside it. I almost cut the paragraph about the home page being a static page. I kept it, because it explains why starting the server with the value could not change the tag.
 
+## Second article: day one advice (chapter 3.11)
+
+On day one I would tell myself: when a page sets its own openGraph block, check the page source for og:image, because the block of the page replaces the block of the layout.
+
+## Phone review (chapter 3.12)
+
+The fix that changed the first five seconds is the gap in the header. On a phone my name and the menu are the first things on the screen, and the two rows of links were 8 pixels apart. Now they are 16 pixels apart. The link padding matters later, when a visitor wants to tap my email address.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had
