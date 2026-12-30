@@ -47,6 +47,10 @@ The index and generateStaticParams both call listPosts() in lib/posts.ts, and th
 
 If the image failed, a stranger would see a card with a grey box or no picture, with my title and description beside it. Then og:title carries the message, so it says my name and what I do: "Hamza Maqbool, full-stack and AI engineer". The description adds the proof, PersonAI.
 
+## First article: what I cut and kept (chapter 3.10)
+
+I cut the paragraph about the green tests from "The problem". It was true, but the last section already says a test that checks a tag exists does not check what is inside it. I almost cut the paragraph about the home page being a static page. I kept it, because it explains why starting the server with the value could not change the tag.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had
