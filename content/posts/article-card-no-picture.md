@@ -12,7 +12,7 @@ My home page has a social card, a picture with my name and one line. When I shar
 
 My article address is /blog/social-card-wrong-address. For this address WhatsApp drew a small card with the title, the first sentence and the host. The picture was missing.
 
-The article was about this same card. I had fixed the address of the card that morning. Now the card had the right address and no picture.
+The article was about this same card. I had fixed the address of the card the same day. Now the card had the right address and no picture.
 
 ## What I tried
 
@@ -49,5 +49,3 @@ $ curl -s http://localhost:3000/blog/social-card-wrong-address | grep -o '<meta 
 ```
 
 Now the article has the tag. My tests did not catch this, because they check the title and the description of an article, not the picture.
-
-WhatsApp keeps the old card for a link it has already seen. To see the new card I added ?v=2 to the end of the address and sent it again.
