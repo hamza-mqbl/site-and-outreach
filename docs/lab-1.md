@@ -39,6 +39,10 @@ The moment in my story: early versions of PersonAI ignored what a user had just 
 
 What I cut: the words "in a session" from the second sentence, and I split two long sentences so each one is 20 words or fewer. The facts did not change. I added no list of skills, because the two project cards on Home already show them with a result. I chose no photo.
 
+## Blog: one list, one filter (chapter 3.7)
+
+The index and generateStaticParams both call listPosts() in lib/posts.ts, and the draft filter sits inside that one function. If each had its own filter, they could disagree. The index would hide a draft, but the build would still make its page, so anyone who typed or guessed the address could read unfinished work. With one filter, a draft has no row and no page. The article page also calls notFound() when getPost() returns nothing, so an unknown address answers 404.
+
 ## Article outline (chapter 3.10)
 
 - Title: a problem you had

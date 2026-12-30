@@ -86,3 +86,28 @@ h1 + .about-text {
   margin-top: var(--space-5);
 }
 /* YOUR TURN end about-styles */
+
+/* Blog (chapter 3.7): the index and the article page. */
+.meta { font-size: var(--size--1); color: var(--muted); }
+
+h1 + .posts { margin-top: var(--space-5); }
+.posts { list-style: none; }
+.posts li + li { margin-top: var(--space-5); }
+.posts h2 { margin-top: 0; margin-bottom: var(--space-1); }
+.posts .meta + p { margin-top: var(--space-2); }
+
+h1 + .meta { margin-top: var(--space-2); }
+.article-body { max-width: var(--measure); margin-top: var(--space-5); }
+.article-body > * + * { margin-top: var(--space-3); }
+.article-body > h2 { margin-top: var(--space-6); margin-bottom: 0; }
+.article-body > h3 { margin-top: var(--space-5); margin-bottom: 0; }
+.article-body ul, .article-body ol { padding-left: var(--space-4); }
+.article-body li + li { margin-top: var(--space-2); }
+.article-body pre {
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--muted);
+  font-size: var(--size--1);
+  overflow-x: auto;
+}
+.article-body pre code { overflow-wrap: normal; }
+

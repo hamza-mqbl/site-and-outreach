@@ -43,11 +43,14 @@ export function listPosts(): Post[] {
   let posts = readAllPosts();
 
   // YOUR TURN start hide-drafts
-  // Chapter 3.7. Drafts are not hidden yet.
+  // Chapter 3.7. One filter for every user of the list: the index, getPost and generateStaticParams.
+  // A draft shows while I work and never on the live site.
+  posts = posts.filter((post) => !(process.env.NODE_ENV === "production" && post.draft));
   // YOUR TURN end hide-drafts
 
   // YOUR TURN start sort-posts
-  // Chapter 3.7. The posts are not sorted yet.
+  // Chapter 3.7. Newest first. A date can be text or a Date object, so compare both as numbers.
+  posts.sort((a, b) => timeOf(b.date) - timeOf(a.date));
   // YOUR TURN end sort-posts
 
   return posts;
