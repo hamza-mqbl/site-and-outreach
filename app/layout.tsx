@@ -16,7 +16,22 @@ const font = Inter({ subsets: ["latin"], weight: ["400", "700"], variable: "--fo
 
 // YOUR TURN start site-metadata
 // Chapter 3.8. Export metadata with metadataBase, a title template, a description and openGraph.
-export const metadata: Metadata = {};
+const siteTitle = "Hamza Maqbool, full-stack and AI engineer";
+const siteDescription =
+  "Hamza Maqbool is a full-stack and AI engineer who built PersonAI, an AI day planner live on iOS and Android. Read his projects and articles.";
+
+export const metadata: Metadata = {
+  // The base turns the relative address of the card image into a full one.
+  metadataBase: new URL(siteUrl()),
+  title: { default: siteTitle, template: "%s | Hamza Maqbool" },
+  description: siteDescription,
+  openGraph: {
+    url: siteUrl(),
+    title: siteTitle,
+    description: siteDescription,
+    type: "website",
+  },
+};
 // YOUR TURN end site-metadata
 
 export default function RootLayout({ children }: { children: ReactNode }) {

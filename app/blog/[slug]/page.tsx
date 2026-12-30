@@ -7,8 +7,22 @@ type Props = { params: Promise<{ slug: string }> };
 
 // YOUR TURN start article-metadata
 // Chapter 3.8. Return the post's title and its first sentence as the description.
-export async function generateMetadata(): Promise<Metadata> {
-  return {};
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getPost(slug);
+  if (!post) return {};
+  const description = firstSentence(post.body);
+  return {
+    title: post.title,
+    description,
+    // Without this block the article would keep the site's og:title from the layout.
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description,
+      url: `/blog/${slug}`,
+    },
+  };
 }
 // YOUR TURN end article-metadata
 

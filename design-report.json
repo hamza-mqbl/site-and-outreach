@@ -54,7 +54,7 @@
         "spacing_share": 1,
         "contrast_failures": []
       },
-      "accessibility": 95
+      "accessibility": 100
     },
     "/about": {
       "375": {
@@ -204,5 +204,5 @@
       "reason": "no article yet"
     }
   ],
-  "accessibility": 95
+  "accessibility": 100
 }

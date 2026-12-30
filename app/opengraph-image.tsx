@@ -1,12 +1,19 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Social card";
+export const alt = "Hamza Maqbool. Full-stack and AI engineer. I built PersonAI, live on iOS and Android.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 // YOUR TURN start og-text
 // Chapter 3.8. Put your name and your one line here. Use raw colours from your variables.
-const CARD = { name: "Your name here", line: "Your one line here", bg: "#ffffff", ink: "#000000", accent: "#000000" };
+// The image is drawn on the server and cannot read CSS variables, so these are copied from styles/variables.css.
+const CARD = {
+  name: "Hamza Maqbool",
+  line: "Full-stack and AI engineer. I built PersonAI, live on iOS and Android.",
+  bg: "#f2f5f9",
+  ink: "#0f1b2d",
+  accent: "#1d4ed8",
+};
 // YOUR TURN end og-text
 
 export default function Image() {
