@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, ResolvingMetadata } from "next";
 import { notFound } from "next/navigation";
 import { renderMarkdown } from "../../../lib/markdown";
 import { firstSentence, formatDate, getPost, listPosts } from "../../../lib/posts";
@@ -7,11 +7,13 @@ type Props = { params: Promise<{ slug: string }> };
 
 // YOUR TURN start article-metadata
 // Chapter 3.8. Return the post's title and its first sentence as the description.
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props, parent?: ResolvingMetadata): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
   const description = firstSentence(post.body);
+  // This openGraph block replaces the layout's whole block, card image included. So pass the image on.
+  const images = parent ? ((await parent).openGraph?.images ?? []) : [];
   return {
     title: post.title,
     description,
@@ -21,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: post.title,
       description,
       url: `/blog/${slug}`,
+      images,
     },
   };
 }
